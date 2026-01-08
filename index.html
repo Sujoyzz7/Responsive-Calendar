@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Responsive Calendar</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="calendar-app" id="calendarApp">
+    <header class="cal-header">
+      <div class="left-controls">
+        <button id="prevBtn" aria-label="Previous month" class="icon-btn">&lt;</button>
+        <button id="todayBtn" aria-label="Go to current month" class="text-btn">Today</button>
+      </div>
+
+      <div class="title-controls">
+        <div class="month-year" id="monthYear" aria-live="polite"></div>
+        <div class="jump-controls">
+          <select id="monthSelect" aria-label="Select month"></select>
+          <input id="yearInput" type="number" aria-label="Enter year" min="1" max="9999" />
+          <button id="goBtn" class="text-btn" aria-label="Go to selected month and year">Go</button>
+        </div>
+      </div>
+
+      <div class="right-controls">
+        <label class="weekstart-toggle">
+          <input type="checkbox" id="weekStartToggle" />
+          Week starts on Monday
+        </label>
+        <button id="nextBtn" aria-label="Next month" class="icon-btn">&gt;</button>
+      </div>
+    </header>
+
+    <section class="calendar" role="application" aria-label="Calendar">
+      <div class="weekday-row" id="weekdayRow" role="row"></div>
+      <div class="days-grid" id="daysGrid" role="grid"></div>
+    </section>
+
+    <footer class="cal-footer">
+      <div id="selectedInfo" class="selected-info">No date selected</div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
